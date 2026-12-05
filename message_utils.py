@@ -12,8 +12,8 @@ def split_message(text: str, max_length: int = 4000) -> list[str]:
     start = 0
     while len(text) - start > max_length:
         end = start + max_length
-        newline = text.rfind("\n", start, end + 1)
-        space = text.rfind(" ", start, end + 1)
+        newline = text.rfind("\n", start, end)
+        space = text.rfind(" ", start, end)
 
         # Prefer a natural boundary, but avoid tiny chunks when possible.
         boundary = max(newline, space)
