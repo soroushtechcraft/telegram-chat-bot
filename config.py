@@ -7,7 +7,7 @@ import os
 class Settings:
     bot_token: str
     openrouter_api_key: str
-    model: str = "openrouter/auto"
+    model: str = "openrouter/free"
     api_url: str = "https://openrouter.ai/api/v1/chat/completions"
     request_timeout: tuple = (10, 60)
     min_message_interval: float = 2.0
@@ -38,7 +38,7 @@ def load_settings() -> Settings:
     return Settings(
         bot_token=bot_token,
         openrouter_api_key=api_key,
-        model=os.getenv("OPENROUTER_MODEL", "openrouter/auto").strip()
-        or "openrouter/auto",
+        model=os.getenv("OPENROUTER_MODEL", "openrouter/free").strip()
+        or "openrouter/free",
         max_tokens=int(os.getenv("OPENROUTER_MAX_TOKENS", "1200")),
     )
