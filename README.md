@@ -2,6 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-EN-1f6feb?style=for-the-badge)](README.md) [![فارسی](https://img.shields.io/badge/فارسی-FA-00a86b?style=for-the-badge)](README.fa.md) [![Русский](https://img.shields.io/badge/Русский-RU-dc3545?style=for-the-badge)](README.ru.md)
 
+## Contents
+
+- [Features](#features)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Run](#run)
+- [Model and cost](#model-and-cost)
+- [Project layout](#project-layout)
+- [Tests](#tests)
+- [Notes](#notes)
+
 
 A small Persian-friendly Telegram chatbot that sends text prompts to the OpenRouter Chat Completions API.
 
