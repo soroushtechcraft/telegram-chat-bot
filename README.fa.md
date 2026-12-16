@@ -1,5 +1,7 @@
 # ربات گفت‌وگوی هوش مصنوعی تلگرام
 
+[![English](https://img.shields.io/badge/English-EN-1f6feb?style=for-the-badge)](README.md) [![فارسی](https://img.shields.io/badge/فارسی-FA-00a86b?style=for-the-badge)](README.fa.md) [![Русский](https://img.shields.io/badge/Русский-RU-dc3545?style=for-the-badge)](README.ru.md)
+
 یک ربات تلگرام ساده و سازگار با زبان فارسی که پیام‌های متنی کاربران را از طریق API گفت‌وگوی OpenRouter به مدل‌های هوش مصنوعی ارسال می‌کند.
 
 ## قابلیت‌ها
